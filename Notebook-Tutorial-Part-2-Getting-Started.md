@@ -4,3 +4,5 @@
 * [Numpy - n-dimensional arrays for Python](https://en.wikipedia.org/wiki/NumPy)
 * [matplotlib](# http://matplotlib.org/users/pyplot_tutorial.html)
 * [Python Magics](http://ipython.readthedocs.io/en/stable/interactive/tutorial.html#magics-explained)
+* [np.linspace](http://docs.scipy.org/doc/numpy/reference/generated/numpy.linspace.html) - Return evenly spaced numbers over a specified interval.
+* [np.random.randn](http://docs.scipy.org/doc/numpy/reference/generated/numpy.random.randn.html) - Return a sample (or samples) from the “standard normal” distribution.
