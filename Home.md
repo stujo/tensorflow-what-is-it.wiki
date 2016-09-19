@@ -25,5 +25,6 @@ Got TensorFlow running on Docker with:
 * Execution Phase - 
 * Constant - 
 * Variable - 
-* Session - 
+* Session - ```with tf.Session():``` In this block we can eval the operations
+
 * Ops (operations) - Constructed during the Construction Phase
