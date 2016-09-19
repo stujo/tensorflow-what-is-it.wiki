@@ -29,9 +29,6 @@ Got TensorFlow running on Docker with:
 * Variable - 
 * Session - ```with tf.Session():``` In this block we can eval the operations
 * Ops (operations) - Constructed during the Construction Phase
-
-
-
     import tensorflow as tf
     with tf.Session():
         # Create a Constant op that produces a 1x2 matrix.  The op is
