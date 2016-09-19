@@ -18,6 +18,8 @@ Got TensorFlow running on Docker with:
 
 * [get_started/basic_usage.html](https://www.tensorflow.org/versions/r0.10/get_started/basic_usage.html)
 
+# Terms
+
 * Nth-order Tensor - How many dimensions the matrix has
 * Tensors - not the data themselves but define it's shape for the pending computations
 * Computation Graph - 
@@ -26,5 +28,26 @@ Got TensorFlow running on Docker with:
 * Constant - 
 * Variable - 
 * Session - ```with tf.Session():``` In this block we can eval the operations
-
 * Ops (operations) - Constructed during the Construction Phase
+
+
+
+    import tensorflow as tf
+    with tf.Session():
+        # Create a Constant op that produces a 1x2 matrix.  The op is
+        # added as a node to the default graph.
+        #
+        # The value returned by the constructor represents the output
+        # of the Constant op.
+        matrix1 = tf.constant([[4., 4.]])
+
+        # Create another Constant that produces a 2x1 matrix.
+        matrix2 = tf.constant([[2.],[2.]])
+
+        # Create a Matmul op that takes 'matrix1' and 'matrix2' as inputs.
+        # The returned value, 'product', represents the result of the matrix
+        # multiplication.
+        product = tf.matmul(matrix1, matrix2)
+
+        result = product.eval()
+        print result
