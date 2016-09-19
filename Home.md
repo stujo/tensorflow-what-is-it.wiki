@@ -27,11 +27,11 @@ Got TensorFlow running on Docker with:
 * Execution Phase - 
 * Constant - 
 * Variable - 
-* Session - ```with tf.Session():``` In this block we can eval the operations
 * Ops (operations) - Constructed during the Construction Phase
+* Session - ```with tf.Session():``` In this block we can eval the operations
 
 
-
+# Session Example
      import tensorflow as tf
      with tf.Session():
         # Create a Constant op that produces a 1x2 matrix.  The op is
@@ -40,14 +40,11 @@ Got TensorFlow running on Docker with:
         # The value returned by the constructor represents the output
         # of the Constant op.
         matrix1 = tf.constant([[4., 4.]])
-
         # Create another Constant that produces a 2x1 matrix.
         matrix2 = tf.constant([[2.],[2.]])
-
         # Create a Matmul op that takes 'matrix1' and 'matrix2' as inputs.
         # The returned value, 'product', represents the result of the matrix
         # multiplication.
         product = tf.matmul(matrix1, matrix2)
-
-        result = product.eval()
+        result = product.eval() # Can only be done in a Session
         print result
