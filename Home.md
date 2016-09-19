@@ -48,3 +48,9 @@ Got TensorFlow running on Docker with:
         product = tf.matmul(matrix1, matrix2)
         result = product.eval() # Can only be done in a Session
         print result
+
+
+# Computational Graph
+
+The graph is build up from the operations in the construction phase. Not until we eval the result in the execution phase is the graph evaluated and the results generated. This allows the engine to split up the computational tasks in efficient ways as it sees fit.
+
