@@ -11,6 +11,11 @@
 * \[(1., a) for a in \[1,2,3\]\] => [(1.0, 1), (1.0, 2), (1.0, 3)]
 * [numpy.ndarray.astype](http://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.astype.html)
 * [NumPy Quickstart](http://docs.scipy.org/doc/numpy-dev/user/quickstart.html)
+* [tf.constant](https://www.tensorflow.org/versions/r0.10/api_docs/python/constant_op.html#constant) - Creates a contant tensor
+* [np.transpose](http://docs.scipy.org/doc/numpy/reference/generated/numpy.transpose.html)
+* [tf.random_normal([2, 1], 0, 0.1))](https://www.tensorflow.org/versions/r0.10/api_docs/python/constant_op.html#random_normal) - Normal distribution of random numbers
+* [tf.initialize_all_variables().run()](https://www.tensorflow.org/versions/r0.10/api_docs/python/state_ops.html#initialize_all_variables) - 
+
 
 ```
 #@test {"output": "ignore"}
@@ -40,6 +45,7 @@ num_examples = 50
 # np.linspace - Return evenly spaced numbers over a specified interval.
 X = np.array([np.linspace(-2, 4, num_examples), np.linspace(-6, 6, num_examples)])
 # npm.random.randn - Return a sample (or samples) from the “standard normal” distribution.
+# += on an np.array
 X += np.random.randn(2, num_examples)
 
 # Destructuring Assignment - http://codeschool.org/python-additional-miscellany/
@@ -60,11 +66,16 @@ learning_rate = 0.002
 # Start the session and give it a variable name sess 
 with tf.Session() as sess:
   # Set up all the tensors, variables, and operations.
+  # Creates a constant tensor
   input = tf.constant(x_with_bias)
+  # Transpose the ndarray y of random float numbers
   target = tf.constant(np.transpose([y]).astype(np.float32))
+  # Creates a variable tensor
   weights = tf.Variable(tf.random_normal([2, 1], 0, 0.1))
-  
+   
+  # Initialize variables ...?obscure?
   tf.initialize_all_variables().run()
+  print('Initialization complete')
                       
   yhat = tf.matmul(input, weights)
   yerror = tf.sub(yhat, target)
@@ -93,4 +104,5 @@ ax2.plot(range(0, training_steps), losses)
 ax2.set_ylabel("Loss")
 ax2.set_xlabel("Training steps")
 plt.show()
+
 ```
