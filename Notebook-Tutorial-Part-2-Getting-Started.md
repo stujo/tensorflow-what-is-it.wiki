@@ -6,4 +6,4 @@
 * [Python Magics](http://ipython.readthedocs.io/en/stable/interactive/tutorial.html#magics-explained)
 * [np.linspace](http://docs.scipy.org/doc/numpy/reference/generated/numpy.linspace.html) - Return evenly spaced numbers over a specified interval.
 * [np.random.randn](http://docs.scipy.org/doc/numpy/reference/generated/numpy.random.randn.html) - Return a sample (or samples) from the “standard normal” distribution.
-# [Destructuring Assignment](http://codeschool.org/python-additional-miscellany/) - ``x, y = X`` ??? Not sure
+* [Destructuring Assignment](http://codeschool.org/python-additional-miscellany/) - ``x, y = X`` ??? Not sure
