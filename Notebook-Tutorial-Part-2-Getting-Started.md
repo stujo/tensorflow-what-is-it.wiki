@@ -66,9 +66,11 @@ x, y = X
 x_with_bias = np.array([(1., a) for a in x]).astype(np.float32)
 
 #Just variables in Python
+# The difference between our current outputs and the training outputs over time
+# Starts high and decreases
 losses = []
 training_steps = 50
-learning_rate = 0.002
+learning_rate = 0.001
 
 # Start the session and give it a variable name sess 
 with tf.Session() as sess:
@@ -92,6 +94,7 @@ with tf.Session() as sess:
   yerror = tf.sub(yhat, target)
     
   # tf.nn.l2_loss - Computes half the L2 norm of a tensor without the sqrt
+  # loss function?
   loss = tf.nn.l2_loss(yerror)
 
   # tf.train.GradientDescentOptimizer - Not sure how this is updating the weights tensor?
@@ -111,15 +114,32 @@ with tf.Session() as sess:
   yhat = yhat.eval()
 
 # Show the fit and the loss over time.
+# destructuring assignment
 fig, (ax1, ax2) = plt.subplots(1, 2)
-plt.subplots_adjust(wspace=.3)
-fig.set_size_inches(10, 4)
-ax1.scatter(x, y, alpha=.7)
-ax1.scatter(x, np.transpose(yhat)[0], c="g", alpha=.6)
-line_x_range = (-4, 6)
-ax1.plot(line_x_range, [betas[0] + a * betas[1] for a in line_x_range], "g", alpha=0.6)
+
+# Adjust whitespace between plots
+plt.subplots_adjust(wspace=.2)
+
+# Output size of the figure
+fig.set_size_inches(12, 4)
+
+# Scatter plot data x and y (pairs?) set with 60% opacity
+ax1.scatter(x, y, alpha=.6)
+# Scatter plot x and np.transpose(yhat)[0] (must be same length), in red, 50% transparency
+# these appear to be the x values mapped onto the 
+ax1.scatter(x, np.transpose(yhat)[0], c="r", alpha=.5)
+line_x_range = (-3, 5)
+
+# Add the line along the slope defined by betas (whatever that is)
+ax1.plot(line_x_range, [betas[0] + a * betas[1] for a in line_x_range], "y", alpha=0.6)
+
+# Create a range of intefers from 0 to training_steps and plot the losses as a curve
 ax2.plot(range(0, training_steps), losses)
+
 ax2.set_ylabel("Loss")
 ax2.set_xlabel("Training steps")
+
+# This line seems to be superfluous removing it doesn't change the behaviour
 plt.show()
+
 ```
