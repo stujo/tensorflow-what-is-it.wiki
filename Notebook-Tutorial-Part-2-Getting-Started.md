@@ -1,5 +1,6 @@
 # Following Tutorial for a Very Simple Neural Net
 
+* [TensorFlow Whitepaper](http://download.tensorflow.org/paper/whitepaper2015.pdf)
 * [2_getting_started.ipynb](http://localhost:8888/notebooks/2_getting_started.ipynb)
 * [Numpy - n-dimensional arrays for Python](https://en.wikipedia.org/wiki/NumPy)
 * [matplotlib](# http://matplotlib.org/users/pyplot_tutorial.html)
