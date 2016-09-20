@@ -18,9 +18,10 @@
 * [tf.matmul]() - Matrix Multiplication
 * [tf.sub]() - Matrix Subtraction ?
 * [tf.nn.l2_loss](https://www.tensorflow.org/versions/r0.7/api_docs/python/nn.html#l2_loss) - Computes half the L2 norm of a tensor without the sqrt
-
-
-
+* [tf.train.GradientDescentOptimizer](https://www.tensorflow.org/versions/r0.10/api_docs/python/train.html#GradientDescentOptimizer) - Optimizer that implements the gradient descent algorithm 0 OBSCURE: What is it operating on?
+* ``_`` in Python is conventionally used for a throwaway variable
+* [``yhat``](http://www.chegg.com/homework-help/definitions/predicted-value-y-hat-31) - The slope of the fitting line
+* [``betas``]() - Not sure what this means
 
 
 ```
@@ -83,18 +84,29 @@ with tf.Session() as sess:
   tf.initialize_all_variables().run()
   print('Initialization complete')
                       
+  # tf.matmul - Matrix Multiplication
+  # What are yhat? Why this name?
   yhat = tf.matmul(input, weights)
+    
+  # tf.sub - Matrix Subtraction
   yerror = tf.sub(yhat, target)
+    
+  # tf.nn.l2_loss - Computes half the L2 norm of a tensor without the sqrt
   loss = tf.nn.l2_loss(yerror)
-  
+
+  # tf.train.GradientDescentOptimizer - Not sure how this is updating the weights tensor?
+  # What is it operating on?
   update_weights = tf.train.GradientDescentOptimizer(learning_rate).minimize(loss)
   
+
+  # _ in Python is conventionally used for a throwaway variable
   for _ in range(training_steps):
     # Repeatedly run the operations, updating the TensorFlow variable.
     update_weights.run()
     losses.append(loss.eval())
 
   # Training is done, get the final values for the graphs
+  # What are betas? Why this name?
   betas = weights.eval()
   yhat = yhat.eval()
 
@@ -110,5 +122,4 @@ ax2.plot(range(0, training_steps), losses)
 ax2.set_ylabel("Loss")
 ax2.set_xlabel("Training steps")
 plt.show()
-
 ```
