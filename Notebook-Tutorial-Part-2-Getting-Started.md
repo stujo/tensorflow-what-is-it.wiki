@@ -15,6 +15,12 @@
 * [np.transpose](http://docs.scipy.org/doc/numpy/reference/generated/numpy.transpose.html)
 * [tf.random_normal([2, 1], 0, 0.1))](https://www.tensorflow.org/versions/r0.10/api_docs/python/constant_op.html#random_normal) - Normal distribution of random numbers
 * [tf.initialize_all_variables().run()](https://www.tensorflow.org/versions/r0.10/api_docs/python/state_ops.html#initialize_all_variables) - 
+* [tf.matmul]() - Matrix Multiplication
+* [tf.sub]() - Matrix Subtraction ?
+* [tf.nn.l2_loss](https://www.tensorflow.org/versions/r0.7/api_docs/python/nn.html#l2_loss) - Computes half the L2 norm of a tensor without the sqrt
+
+
+
 
 
 ```
