@@ -42,11 +42,6 @@ import matplotlib.pyplot as plt
 # http://ipython.readthedocs.io/en/stable/interactive/tutorial.html#magics-explained
 %matplotlib inline
 
-
-from mpl_toolkits.mplot3d import Axes3D
-
-
-
 # Set up the data with a noisy linear relationship between X and Y.
 # Variable?
 num_examples = 5
