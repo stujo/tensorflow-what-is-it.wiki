@@ -1,2 +1,5 @@
 * [graphlab](https://turi.com/download/install-graphlab-create.html) - Apple bought? Wrapper around SciKit Learn
 * [SciKit-Learn](http://scikit-learn.org/stable/) - graphlab.linear_regression.create(train_data,target='price'...)
+* Hadoop - Environment
+
+
