@@ -3,4 +3,5 @@
 * Hadoop - Environment
 * [Support Vector Machines](https://www.youtube.com/watch?v=_PwhiWxHK8o)
 * [Coursera - Machine Learning](https://www.coursera.org/learn/machine-learning)
-
+* [Calculus I](http://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx) - Notes from an instructor
+* [Calculus II](http://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx) - Notes from an instructor
