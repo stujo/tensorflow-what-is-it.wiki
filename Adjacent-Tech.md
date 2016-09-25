@@ -5,4 +5,4 @@
 * [Coursera - Machine Learning](https://www.coursera.org/learn/machine-learning)
 * [Calculus I](http://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx) - Notes from an instructor
 * [Calculus II](http://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx) - Notes from an instructor
-* [Colin McDonnell - Machine Learning](https://www.youtube.com/watch?v=cbeTc-Urqak&list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9)
+* [Colin McDonnell - Machine Learning](https://www.youtube.com/playlist?list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9)
