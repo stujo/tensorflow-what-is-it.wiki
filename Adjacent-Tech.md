@@ -8,3 +8,4 @@
 * [Colin McDonnell - Machine Learning](https://www.youtube.com/playlist?list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9)
 * [t-sne](https://lvdmaaten.github.io/tsne/) - Clustering of feature vectors
 * [LeNet-5, convolutional neural networks](http://yann.lecun.com/exdb/lenet/index.html) - Yann LeCunn Digit Recognition
+* [Large Scale Vision Search 2012](http://image-net.org/challenges/LSVRC/2012/)
