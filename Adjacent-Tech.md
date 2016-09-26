@@ -18,3 +18,4 @@
     * Shifting inputs to around 0
     * Scaling inputs to 1 to -1 
   * [Principal Component Analysis](http://setosa.io/ev/principal-component-analysis/)
+  * [Momentum vs Pure Gradient Descent](https://www.youtube.com/watch?v=LdkkZglLZ0Q&index=27&list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9)
