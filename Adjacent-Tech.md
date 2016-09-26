@@ -13,7 +13,8 @@
 * Hidden Unit Functions
   * Hyperbolic Tangent
   * Logistic - Leaves space at high and low end
-* Input Processing - Help with Uniform (Circular) Error Surfaces
-  * Shifting inputs to around 0
-  * Scaling inputs to 1 to -1 
-* [Principal Component Analysis](http://setosa.io/ev/principal-component-analysis/)
+* [Training Phase Tips](https://www.youtube.com/watch?v=Xjtu1L7RwVM&list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9&index=26)
+  * Input Processing - Help with Uniform (Circular) Error Surfaces
+    * Shifting inputs to around 0
+    * Scaling inputs to 1 to -1 
+  * [Principal Component Analysis](http://setosa.io/ev/principal-component-analysis/)
