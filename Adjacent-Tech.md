@@ -10,3 +10,7 @@
 * [LeNet-5, convolutional neural networks](http://yann.lecun.com/exdb/lenet/index.html) - Yann LeCunn Digit Recognition
 * [Large Scale Vision Search 2012](http://image-net.org/challenges/LSVRC/2012/)
 * [http://deeplearning.net/tutorial/lenet.html](http://deeplearning.net/tutorial/lenet.html)
+* Hidden Unit Functions
+  * Hyperbolic Tangent
+  * Logistic - Leaves space at high and low end
+ 
