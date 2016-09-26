@@ -20,3 +20,4 @@
   * [Principal Component Analysis](http://setosa.io/ev/principal-component-analysis/)
   * [Momentum vs Pure Gradient Descent](https://www.youtube.com/watch?v=LdkkZglLZ0Q&index=27&list=PLoRl3Ht4JOcdU872GhiYWf6jwrk_SNhz9)
 * [/r/MachineLearning](https://www.reddit.com/r/MachineLearning/)
+* [Understanding LSTMs](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
